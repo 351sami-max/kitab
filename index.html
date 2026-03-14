@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitab | Modern Dars-e-Nizami Library</title>
+    <meta name="description" content="Access all Dars-e-Nizami books in PDF format. A modern, digital library for Islamic students and scholars.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <i data-lucide="book-open"></i>
+            KITAB<span>.</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#library">Library</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>Digital Dars-e-Nizami</h1>
+        <p>Explore the complete collection of Dars-e-Nizami books in high-quality PDF format. Modern access to traditional knowledge.</p>
+        
+        <div class="search-container">
+            <i data-lucide="search" class="search-icon"></i>
+            <input type="text" id="searchInput" placeholder="Search by book title, author, or category...">
+        </div>
+    </header>
+
+    <section id="library">
+        <h2 class="section-title">Explore Library</h2>
+        
+        <div class="categories-scroll" id="categoryList">
+            <div class="category-pill active" data-category="all">All Books</div>
+            <div class="category-pill" data-category="Sarf">Sarf (Morphology)</div>
+            <div class="category-pill" data-category="Nahw">Nahw (Syntax)</div>
+            <div class="category-pill" data-category="Fiqh">Fiqh (Jurisprudence)</div>
+            <div class="category-pill" data-category="Hadith">Hadith</div>
+            <div class="category-pill" data-category="Tafsir">Tafsir</div>
+            <div class="category-pill" data-category="Mantiq">Mantiq (Logic)</div>
+            <div class="category-pill" data-category="Adab">Adab (Literature)</div>
+        </div>
+
+        <div class="books-grid" id="bookGrid">
+            <!-- Books will be injected here by JavaScript -->
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="justify-content: center; margin-bottom: 1rem;">
+                <i data-lucide="book-open"></i>
+                KITAB<span>.</span>
+            </div>
+            <p>Elevating the student experience with modern technology.</p>
+            <p class="footer-text">&copy; 2024 Kitab Digital Library. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
